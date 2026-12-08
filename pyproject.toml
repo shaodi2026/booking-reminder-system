@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "booking-reminder-system"
+version = "0.1.0"
+description = "Zero-dependency booking import, scheduling, reminder rhythm engine, no-show risk scoring and daily reports"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+keywords = ["booking", "reminder", "scheduling", "no-show", "automation"]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
